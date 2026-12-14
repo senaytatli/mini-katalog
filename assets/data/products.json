@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Seramik Kupa",
+    "category": "Yaşam",
+    "price": 249.9,
+    "image": "assets/images/kupa.jpg",
+    "description": "Günlük kahve ve çay molalarınıza eşlik eden sade seramik kupa."
+  },
+  {
+    "id": 2,
+    "name": "Masa Lambası",
+    "category": "Ev",
+    "price": 899.9,
+    "image": "assets/images/lamba.jpg",
+    "description": "Çalışma alanınıza sıcak bir ışık katan minimal masa lambası."
+  },
+  {
+    "id": 3,
+    "name": "Not Defteri",
+    "category": "Kırtasiye",
+    "price": 179.9,
+    "image": "assets/images/defter.jpg",
+    "description": "Fikirlerinizi ve günlük notlarınızı saklamak için çizgili defter."
+  },
+  {
+    "id": 4,
+    "name": "Bez Çanta",
+    "category": "Yaşam",
+    "price": 299.9,
+    "image": "assets/images/canta.jpg",
+    "description": "Günlük kullanıma uygun, hafif ve kullanışlı bez çanta."
+  },
+  {
+    "id": 5,
+    "name": "Masa Saati",
+    "category": "Ev",
+    "price": 549.9,
+    "image": "assets/images/saat.jpg",
+    "description": "Sade tasarımıyla yaşam alanlarına uyum sağlayan masa saati."
+  },
+  {
+    "id": 6,
+    "name": "Kalem Seti",
+    "category": "Kırtasiye",
+    "price": 129.9,
+    "image": "assets/images/kalem.jpg",
+    "description": "Yazı yazmayı keyifli hale getiren üçlü kalem seti."
+  }
+]
